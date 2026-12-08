@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="AutoFunnel AI">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#31845C"/>
+      <stop offset="1" stop-color="#08498D"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.22" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#31845C" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#080E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.82" cy="0.86" r="0.8">
+      <stop offset="0" stop-color="#08498D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#080E1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#080E1A"/>
+  <rect width="1280" height="720" fill="url(#glowA)"/>
+  <rect width="1280" height="720" fill="url(#glowB)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" fill="none">
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720"/>
+    <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280"/>
+  </g>
+
+  <g fill="#FFFFFF" opacity="0.5">
+    <circle cx="760" cy="128" r="7"/>
+    <circle cx="860" cy="112" r="9"/>
+    <circle cx="960" cy="126" r="7"/>
+    <circle cx="1040" cy="108" r="6"/>
+  </g>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2" fill="url(#brand)">
+    <polygon points="700,170 1100,170 1062,238 738,238" opacity="0.95"/>
+    <polygon points="738,252 1062,252 1024,320 776,320" opacity="0.78"/>
+    <polygon points="776,334 1024,334 986,402 814,402" opacity="0.6"/>
+    <polygon points="814,416 986,416 948,484 852,484" opacity="0.42"/>
+  </g>
+  <rect x="884" y="498" width="32" height="82" rx="12" fill="url(#brand)" opacity="0.35"/>
+  <circle cx="900" cy="618" r="34" fill="#C7A436"/>
+  <path d="M884 618l11 12 22-24" stroke="#080E1A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="92" y="288" font-size="72" font-weight="800" fill="#FFFFFF">AutoFunnel<tspan fill="#4FA378"> AI</tspan></text>
+    <text x="92" y="352" font-size="30" fill="#9FB3C8">Tunnels de vente générés par l'IA</text>
+    <g font-size="24" fill="#D7E3EE">
+      <rect x="92" y="404" width="150" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22"/>
+      <text x="167" y="435" text-anchor="middle">Next.js</text>
+      <rect x="262" y="404" width="82" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22"/>
+      <text x="303" y="435" text-anchor="middle">IA</text>
+      <rect x="364" y="404" width="196" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22"/>
+      <text x="462" y="435" text-anchor="middle">Systeme.io</text>
+    </g>
+  </g>
+</svg>

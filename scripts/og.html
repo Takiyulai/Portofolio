@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1200px; height:630px; }
+  body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background:#101216;
+    color:#f8fafc;
+    overflow:hidden;
+    position:relative;
+  }
+  .glow1 { position:absolute; width:720px; height:720px; border-radius:50%;
+    background:radial-gradient(circle, rgba(255,106,84,0.28) 0%, rgba(255,106,84,0) 70%);
+    top:-260px; right:-180px; }
+  .glow2 { position:absolute; width:620px; height:620px; border-radius:50%;
+    background:radial-gradient(circle, rgba(59,90,245,0.16) 0%, rgba(59,90,245,0) 70%);
+    bottom:-260px; left:-160px; }
+  .wrap { position:relative; z-index:2; height:100%; padding:72px 84px; display:flex; flex-direction:column; justify-content:center; }
+  .eyebrow { display:inline-flex; align-items:center; gap:10px; font-size:24px; letter-spacing:3px;
+    text-transform:uppercase; color:#ff6a54; font-weight:700; margin-bottom:26px; }
+  .eyebrow .bar { width:46px; height:4px; background:#ff6a54; border-radius:2px; }
+  h1 { font-size:84px; font-weight:800; line-height:1.02; letter-spacing:-1px; }
+  h1 .accent { color:#ff6a54; }
+  .sub { margin-top:22px; font-size:38px; color:#cbd5e1; font-weight:500; }
+  .pills { margin-top:40px; display:flex; gap:16px; }
+  .pill { padding:12px 26px; border-radius:999px; border:1px solid rgba(255,255,255,0.22);
+    background:rgba(255,255,255,0.06); font-size:26px; color:#e2e8f0; }
+  .url { position:absolute; bottom:46px; left:84px; z-index:2; font-size:26px; color:#94a3b8; letter-spacing:1px; }
+</style>
+</head>
+<body>
+  <div class="glow1"></div>
+  <div class="glow2"></div>
+  <div class="wrap">
+    <div class="eyebrow"><span class="bar"></span> Portfolio</div>
+    <h1>Takiyulai <span class="accent">DRAMANE</span></h1>
+    <div class="sub">Développeur Web Full Stack — sites modernes, rapides &amp; sur mesure</div>
+    <div class="pills">
+      <span class="pill">React</span>
+      <span class="pill">PHP</span>
+      <span class="pill">Tailwind CSS</span>
+      <span class="pill">API REST</span>
+    </div>
+  </div>
+  <div class="url">takiyulai.vercel.app</div>
+</body>
+</html>

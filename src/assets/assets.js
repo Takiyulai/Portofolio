@@ -2,8 +2,9 @@ import { FaHtml5, FaCss3Alt, FaJs, FaPhp, FaReact, FaBootstrap, FaGithub, FaData
 import { SiTailwindcss } from 'react-icons/si'
 import img0 from './takiyulai.png'
 import img1 from './img1.png'
-import img2 from './img2.png'
 import img3 from './img3.png'
+import autofunnelImg from './autofunnel.svg'
+import agrocorridorImg from './agrocorridor.svg'
 
 export const assets = { profileImg: img0 }
 
@@ -58,12 +59,21 @@ export const projects = [
     code: "#"
   },
   {
-    title: "Gestion Bar & Restaurant",
-    descriptionFr: "Gestion des stocks, génération de reçus, dashboard CA.",
-    descriptionEn: "Inventory management, receipt generation, revenue dashboard.",
-    image: img2,
-    tech: ["PHP", "MySQL", "Bootstrap", "JS"],
-    demo: "https://bares.free.nf/login.php",
+    title: "AutoFunnel AI",
+    descriptionFr: "Plateforme IA générant tunnels de vente et pages de capture prêts à publier.",
+    descriptionEn: "AI platform generating ready-to-publish sales funnels and lead-capture pages.",
+    image: autofunnelImg,
+    tech: ["Next.js", "AI", "Systeme.io", "Tailwind"],
+    demo: "https://autofunnelai.cloud",
+    code: "#"
+  },
+  {
+    title: "Agro Corridor Intelligence",
+    descriptionFr: "Dashboard d'intelligence agricole : prix, volumes et normes d'export.",
+    descriptionEn: "Agri intelligence dashboard: prices, volumes and export standards.",
+    image: agrocorridorImg,
+    tech: ["React", "Data Viz", "API REST", "Tailwind"],
+    demo: "https://intelligenceeco.vercel.app",
     code: "#"
   },
   {

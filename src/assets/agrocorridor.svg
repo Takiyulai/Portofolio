@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Agro Corridor Intelligence">
+  <defs>
+    <linearGradient id="amber" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#F5A524"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FA378"/>
+      <stop offset="1" stop-color="#12402A"/>
+    </linearGradient>
+    <radialGradient id="gA" cx="0.8" cy="0.18" r="0.8">
+      <stop offset="0" stop-color="#F5A524" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#0B1410" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gB" cx="0.15" cy="0.9" r="0.85">
+      <stop offset="0" stop-color="#1E5B3A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0B1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#0B1410"/>
+  <rect width="1280" height="720" fill="url(#gA)"/>
+  <rect width="1280" height="720" fill="url(#gB)"/>
+
+  <g stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" fill="none">
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720"/>
+    <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280"/>
+  </g>
+
+  <path d="M660 640C800 600 900 430 1200 300" stroke="#F5A524" stroke-opacity="0.45" stroke-width="3" stroke-dasharray="14 12" fill="none"/>
+
+  <g fill="url(#amber)">
+    <rect x="740" y="470" width="52" height="100" rx="8"/>
+    <rect x="820" y="410" width="52" height="160" rx="8"/>
+    <rect x="900" y="350" width="52" height="220" rx="8"/>
+    <rect x="980" y="300" width="52" height="270" rx="8"/>
+    <rect x="1060" y="240" width="52" height="330" rx="8"/>
+  </g>
+  <path d="M700 570H1160" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+
+  <polyline points="766,450 846,390 926,330 1006,280 1086,220" fill="none" stroke="#F5A524" stroke-width="4" stroke-opacity="0.9"/>
+  <g fill="#F5A524">
+    <circle cx="766" cy="450" r="9"/>
+    <circle cx="846" cy="390" r="9"/>
+    <circle cx="926" cy="330" r="9"/>
+    <circle cx="1006" cy="280" r="9"/>
+    <circle cx="1086" cy="220" r="9"/>
+  </g>
+
+  <g transform="translate(1112,84)">
+    <path d="M96 0C96 62 56 100 0 106 6 44 44 6 96 0Z" fill="url(#leafGrad)"/>
+    <path d="M96 0C64 32 40 66 22 104" stroke="#0B1410" stroke-opacity="0.45" stroke-width="4" fill="none"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="92" y="252" font-size="68" font-weight="800" fill="#FFFFFF">Agro Corridor</text>
+    <text x="92" y="332" font-size="68" font-weight="800" fill="#F5A524">Intelligence</text>
+    <text x="92" y="392" font-size="26" fill="#A7B5AC">Prix · Volumes · Normes d'export</text>
+    <g font-size="24" fill="#DCE7DF">
+      <rect x="92" y="428" width="112" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="148" y="459" text-anchor="middle">React</text>
+      <rect x="224" y="428" width="152" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="300" y="459" text-anchor="middle">Data Viz</text>
+      <rect x="396" y="428" width="92" height="46" rx="23" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="442" y="459" text-anchor="middle">API</text>
+    </g>
+  </g>
+</svg>

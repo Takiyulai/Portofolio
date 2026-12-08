@@ -36,7 +36,7 @@ export const translations = {
     
     // Projects
     projects_title: "Mes Projets",
-    projects_subtitle: "Voici trois de mes projets récents que j'ai conçus et développés avec passion pour mes clients.",
+    projects_subtitle: "Voici une sélection de mes projets récents, conçus et développés avec passion pour mes clients.",
     projects_demo: "Démo",
     projects_code: "Code",
     
@@ -119,7 +119,7 @@ export const translations = {
     
     // Projects
     projects_title: "My Projects",
-    projects_subtitle: "Here are three of my recent projects I designed and developed with passion for my clients.",
+    projects_subtitle: "Here is a selection of my recent projects, designed and developed with passion for my clients.",
     projects_demo: "Demo",
     projects_code: "Code",
     

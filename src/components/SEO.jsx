@@ -5,7 +5,7 @@ const SEO = ({
   title = "Takiyulai DRAMANE | Développeur Web Full Stack",
   description = "Portfolio de Takiyulai DRAMANE, développeur web full stack. Création de solutions web modernes qui transforment les visiteurs en clients.",
   url = "https://takiyulai.vercel.app",
-  image = "https://takiyulai.vercel.app/assets/takiyulai.png",
+  image = "https://takiyulai.vercel.app/og-image.png",
   keywords = "Takiyulai DRAMANE, développeur web full stack, freelance web, création site web, développement web sur mesure, portfolio développeur, React, PHP, Tailwind CSS, Bootstrap, développeur web Bénin"
 }) => {
   const structuredData = {
@@ -68,7 +68,7 @@ const SEO = ({
       </script>
 
       {/* Favicon */}
-      <link rel="icon" href="/assets/favicon.ico" type="image/x-icon" />
+      <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     </Helmet>
   );
 };
